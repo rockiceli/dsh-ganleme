@@ -1,0 +1,6 @@
+﻿node_modules/
+ratings.json
+rate-debug.log
+progress-history.json*
+*.bak-*
+preview/board.html

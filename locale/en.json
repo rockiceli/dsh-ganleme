@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project Organizer",
+    "description": "Auto-attaches sessions to project workspaces by working directory and adds a Projects panel."
+  }
+}

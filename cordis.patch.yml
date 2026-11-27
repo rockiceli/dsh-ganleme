@@ -1,0 +1,3 @@
+- insert:
+    - id: project-organizer
+      name: '@local/project-organizer'
